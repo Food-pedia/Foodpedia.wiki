@@ -1,4 +1,4 @@
-## 👩‍👧‍👧Team Member
+## 👩‍👧‍👧 Team Member
 |                                        Dayon Moon                                         |                             Hearim Moon                              |                                       Yeonju Jeong                                        |
 |:-----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------:|
 | <img src="https://avatars.githubusercontent.com/u/57654681?v=4" width="200" height="200"> | <img src="https://i.imgur.com/BiQISat.jpg" width="200" height="200"> | <img src="https://avatars.githubusercontent.com/u/52782923?v=4" width="200" height="200"> |
