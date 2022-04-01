@@ -9,3 +9,4 @@
 - 금요일 ↠ Scrum 회의록 + 회고록 작성(오후 **5시**)
 - 작성한 회의록은 Wiki에 기록
 - [💬 Scrum](https://github.com/Food-pedia/Foodpedia/wiki/%F0%9F%97%A8%EF%B8%8F-Scrum)
+- [🤔 Memoir](https://github.com/Food-pedia/Foodpedia/wiki/%F0%9F%A4%94-Memoir)
