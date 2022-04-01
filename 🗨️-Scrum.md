@@ -20,6 +20,6 @@
 - 혜림 : Pycharm SSH 연결
 - 연주 : mysql 및 mysql workbench 설치 완료
 ## 🌞 Today 
-- 다연 : 크롤링한 이미지 공유를 해 압축
+- 다연 : 크롤링한 이미지 데이터 정제, 공유를 위한 압축
 - 혜림 : MySQL SSH 연결
 - 연주 : mysql 사용법 학습 및 공공데이터 DB 구축 시작
