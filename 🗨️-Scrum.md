@@ -23,3 +23,13 @@
 - 다연 : 크롤링한 이미지 데이터 정제, 공유를 위한 압축
 - 혜림 : MySQL SSH 연결
 - 연주 : mysql 사용법 학습 및 공공데이터 DB 구축 시작
+
+# Tue 4 5
+## 🌚 Yesterday
+- 다연 : 크롤링한 이미지 압축 후 공유 완료, 데이터 정제는 라벨링 과정 중 진행하기로 함
+- 혜림 : MySQL SSH 연결시도 하였으나 해당 IP connection error로 연결실패
+- 연주 : MySQL ssh 연결시도 및 실패(openserver error)
+## 🌞 Today 
+- 다연 : Data Annotation 방법 학습 및 크롤링 재시도
+- 혜림 : Roboflow setting
+- 연주 : 공공데이터 DB 구축 시도
