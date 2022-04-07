@@ -33,3 +33,13 @@
 - 다연 : Data Annotation 방법 학습 및 크롤링 재시도
 - 혜림 : Roboflow setting
 - 연주 : 공공데이터 DB 구축 시도
+
+# Thu 4 7
+## 🌚 Yesterday
+- 다연 : 크롤링을 완료한 이미지의 저화질로 인해 크롤링 재완료, Data Annotation 방법 학습 완료
+- 혜림 : Roboflow setting 완료, Data Annotation 방법 설명 완료
+- 연주 : 공공데이터 db 구축을 시도했으나 데이터양이 너무 많아(9만여개) error 생김
+## 🌞 Today 
+- 다연 : 이미지 1000장 Annotation 수행
+- 혜림 : 이미지 1000장 Annotation 수행
+- 연주 : 엑셀 파일을 이용해 공공데이터 DB 구축 시도
