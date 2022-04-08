@@ -43,3 +43,13 @@
 - 다연 : 이미지 1000장 Annotation 수행
 - 혜림 : 이미지 1000장 Annotation 수행
 - 연주 : 엑셀 파일을 이용해 공공데이터 DB 구축 시도
+
+# Fri 4 8
+## 🌚 Yesterday
+- 다연 : 이미지 1,500장 Annotation 수행
+- 혜림 : 이미지 500장 Annotation 수행
+- 연주 : 공공데이터 db 저장 방법 공부
+## 🌞 Today 
+- 다연 : 이미지 1,000장 Annotation 수행
+- 혜림 : 이미지 1000장 Annotation 수행
+- 연주 : 이미지 500장 Annotation 수행
