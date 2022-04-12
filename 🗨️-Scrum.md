@@ -53,3 +53,13 @@
 - 다연 : 이미지 1,000장 Annotation 수행
 - 혜림 : 이미지 1000장 Annotation 수행
 - 연주 : 이미지 500장 Annotation 수행
+
+# Tue 4 12
+## 🌚 Yesterday
+- 다연 : 이미지 1,000장 Annotation 수행
+- 혜림 : 1000장을 목표로 했으나 이미지 100장 Annotation 수행
+- 연주 : 이미지 150장 Annotation 수행
+## 🌞 Today 
+- 다연 : Image resize 코드 구현 or 기존 프로그램 탐색
+- 혜림 : AI Hub Kfood dataset XML 파일 생성 (국 ~ 떡)
+- 연주 : Flutter 강의 수강
