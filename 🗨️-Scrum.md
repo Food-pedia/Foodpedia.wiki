@@ -63,3 +63,13 @@
 - 다연 : Image resize 코드 구현 or 기존 프로그램 탐색
 - 혜림 : AI Hub Kfood dataset XML 파일 생성 (국 ~ 떡)
 - 연주 : Flutter 강의 수강
+
+# Thu 4 14
+## 🌚 Yesterday
+- 다연 : Image resizing 기존 프로그램 탐색 : 맥 기본 기능 이용
+- 혜림 : AI Hub Kfood dataset xml 파일 생성 (국 ~ 무침)
+- 연주 : Flutter 설치 완료
+## 🌞 Today 
+- 다연 : 이미지 150,000장 중 50,000장 resizing
+- 혜림 : AI Hub Kfood dataset xml 파일 생성 (무침 ~ 전골)
+- 연주 : Kotlin 강의 수강
