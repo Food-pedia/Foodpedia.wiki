@@ -73,3 +73,13 @@
 - 다연 : 이미지 150,000장 중 50,000장 resizing
 - 혜림 : AI Hub Kfood dataset xml 파일 생성 (무침 ~ 전골)
 - 연주 : Kotlin 강의 수강
+
+# Fri 4 15
+## 🌚 Yesterday
+- 다연 : 목표 50,000장 중 10,000장 완료
+- 혜림 : AI Hub Kfood dataset xml 모든 파일 생성완료
+- 연주 : Kotlin 강의 수강(기본 문법)
+## 🌞 Today 
+- 다연 : 이미지 10,000장 resizing
+- 혜림 : Kotlin 학습
+- 연주 : Kotlin 학습
