@@ -153,3 +153,13 @@
 - 다연 : 시험기간 전 하루 휴식
 - 혜림 : kotlin 학습 및 모델 학습
 - 연주 : kotlin 강의 수강
+
+# Thu 5 5
+## 🌚 Yesterday
+- 다연 : 잠정 휴식 
+- 혜림 : 모델 학습
+- 연주 : kotlin 학습
+## 🌞 Today 
+- 다연 : kotlin 학습
+- 혜림 : kotlin 학습 및 모델 학습
+- 연주 : kotlin 강의 수강
