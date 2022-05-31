@@ -253,3 +253,13 @@
 - 다연 : 스프링 프레임워크 공부 
 - 혜림 : yolox export onnx 오류 해결
 - 연주 : 식품 인식 결과 화면 구현
+
+# Tue 5 31
+## 🌚 Yesterday
+- 다연 : 
+- 혜림 : yolox model onnx로 export -> .pb -> .tflite
+- 연주 : 식품 인식 화면 UI 구현
+## 🌞 Today 
+- 다연 : 
+- 혜림 : 안드로이드 모델 연결
+- 연주 : 자바로 카메라 기능 재구현
