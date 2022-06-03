@@ -273,3 +273,13 @@
 - 다연 : db에 등록되지 않은 식품 영양정보 검색
 - 혜림 : tflite reshape
 - 연주 : 식품 인식 UI 구현
+
+# Fri 6 3
+## 🌚 Yesterday
+- 다연 : [대체 사이트](https://www.fatsecret.kr/칼로리-영양소/)에서 식품의약품안전처에 등록되지않은 식품영양정보를 db에 등록
+- 혜림 : tensor shape 변경
+- 연주 : 식품 인식 화면 구현 중
+## 🌞 Today 
+- 다연 : 식단기록 UI 구현
+- 혜림 : tensorflow API 연구
+- 연주 : 식품 인식 화면 구현 완료하기
