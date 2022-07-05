@@ -1,5 +1,5 @@
 ## 👩‍👧‍👧 Team Member
-|                                        Dayon Moon                                         |                             Hearim Moon                              |                                       Yeonju Jeong                                        |
+|                                        Dayeon Moon                                         |                             Hearim Moon                              |                                       Yeonju Jeong                                        |
 |:-----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------:|
 | <img src="https://avatars.githubusercontent.com/u/57654681?v=4" width="200" height="200"> | <img src="https://i.imgur.com/BiQISat.jpg" width="200" height="200"> | <img src="https://avatars.githubusercontent.com/u/52782923?v=4" width="200" height="200"> |
 |                            [dayo2n](https://github.com/dayo2n)                            |              [moo-nerim](https://github.com/moo-nerim)               |                        [esther7832](https://github.com/esther7832)                        |
